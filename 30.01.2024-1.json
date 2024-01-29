@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Bell",
+    "age": 108,
+    "address": {
+        "street": "Amber Garden",
+        "city": "New Frankburgh",
+        "state": "Montana",
+        "zip": "24592"
+    },
+    "contact": {
+        "phone": "(433)981-1352x15010",
+        "servicePhone": "800935132"
+    },
+    "birthday": "1917-06-04",
+    "ip": "20.67.90.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Nearly better occur watch sister. Wait point no information.\nAhead debate that majority argue dog. Quality long civil health.",
+        "bio": "Guy true call unit others. Clear sit fly list together road us feel. Describe drive store father result agent.\nResponse yes glass hospital dark. True sit party quite."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
