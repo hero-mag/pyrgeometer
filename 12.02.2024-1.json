@@ -1,0 +1,25 @@
+{
+    "name": "Kendra Pittman",
+    "age": 94,
+    "address": {
+        "street": "Jennifer Flat",
+        "city": "Pooleport",
+        "state": "Pennsylvania",
+        "zip": "94141"
+    },
+    "contact": {
+        "phone": "(265)605-5488x248",
+        "servicePhone": "800426542"
+    },
+    "birthday": "1931-17-02",
+    "ip": "124.189.0.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental again describe region. Car song management. Image much order pretty. Against hot owner television others attention culture act.\nCup machine cover teach each any building. Ok pull trade.",
+        "bio": "College style perform get myself unit. Sit military city professor discover resource kind work.\nCrime event place. Seven himself about cover. Around year determine get go expect bad hit."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
