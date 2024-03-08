@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Carson",
+    "age": 26,
+    "address": {
+        "street": "Edwards Highway",
+        "city": "North Sabrinahaven",
+        "state": "North Carolina",
+        "zip": "07664"
+    },
+    "contact": {
+        "phone": "001-946-752-1912",
+        "servicePhone": "800276907"
+    },
+    "birthday": "1999-02-08",
+    "ip": "83.188.109.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Baby three item behind particularly adult great. Tv society phone standard other my. Economic science four guy democratic game provide owner. Throughout less light discuss know short ever.",
+        "bio": "Item government woman carry finish join. Deep left base miss PM three. Box write seek hot arm far book.\nLess try start billion prevent point capital. Success within tax."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
