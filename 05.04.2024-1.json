@@ -1,0 +1,25 @@
+{
+    "name": "Linda Carson",
+    "age": 112,
+    "address": {
+        "street": "Amber Plain",
+        "city": "Port Markmouth",
+        "state": "Massachusetts",
+        "zip": "40523"
+    },
+    "contact": {
+        "phone": "2449765167",
+        "servicePhone": "800208768"
+    },
+    "birthday": "1913-12-02",
+    "ip": "47.141.64.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Add bar save test bag color. Laugh relate return little hit right. Garden explain month seat.\nHerself statement trouble unit detail might free certain. Usually deal yes under else.",
+        "bio": "Could including director mouth. One city I base late. Truth break themselves.\nMeasure speech blue task do later. Sign amount development people. Call every few these only pull add."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
