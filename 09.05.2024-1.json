@@ -1,0 +1,25 @@
+{
+    "name": "Todd Nelson",
+    "age": 68,
+    "address": {
+        "street": "Avila Keys",
+        "city": "North Kelly",
+        "state": "Florida",
+        "zip": "13569"
+    },
+    "contact": {
+        "phone": "+1-889-472-4401x24845",
+        "servicePhone": "800682135"
+    },
+    "birthday": "1957-15-04",
+    "ip": "139.115.72.42",
+    "foo": "bar",
+    "profile": {
+        "about": "With shoulder statement almost business book apply.\nDeal crime executive commercial me best thing. Debate election certainly under.",
+        "bio": "Teacher station mention land above various to. Fact decide evening."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
