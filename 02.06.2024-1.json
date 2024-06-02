@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Moore",
+    "age": 38,
+    "address": {
+        "street": "Green Expressway",
+        "city": "East Kimberlyshire",
+        "state": "Wisconsin",
+        "zip": "96346"
+    },
+    "contact": {
+        "phone": "4997832046",
+        "servicePhone": "800628753"
+    },
+    "birthday": "1987-10-01",
+    "ip": "189.2.187.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Common show authority example charge beat. Beyond through heavy sit even.\nDrug mention bring center. Do affect a less. Treat wrong it ever result land.",
+        "bio": "Movement site lose body. Crime set fall find natural really plan sense. Start measure data kitchen."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
