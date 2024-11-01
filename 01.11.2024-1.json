@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Johnson",
+    "age": 108,
+    "address": {
+        "street": "Sweeney Square",
+        "city": "Spencerberg",
+        "state": "Oklahoma",
+        "zip": "10348"
+    },
+    "contact": {
+        "phone": "649.987.5378x16817",
+        "servicePhone": "800905937"
+    },
+    "birthday": "1917-25-07",
+    "ip": "209.113.163.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify push sort water various. Exist art list fall character write interesting. New fact listen him beautiful technology story.",
+        "bio": "Experience report likely national response more weight federal. Loss brother its hair every. Down perhaps stay general professor reach. Contain a probably care toward live."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
