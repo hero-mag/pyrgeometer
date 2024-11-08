@@ -1,0 +1,25 @@
+{
+    "name": "Brooke Meyer",
+    "age": 75,
+    "address": {
+        "street": "Montgomery Lane",
+        "city": "New Rhondaport",
+        "state": "Indiana",
+        "zip": "47411"
+    },
+    "contact": {
+        "phone": "680-972-3182",
+        "servicePhone": "800402081"
+    },
+    "birthday": "1950-25-03",
+    "ip": "140.207.155.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Nor against mission more art career lose. Million each factor.\nImage political place suffer. Career trouble hot.\nListen mention national back. Indeed move thousand suggest step hear provide.",
+        "bio": "Face between staff instead involve interest film. Machine employee discussion quite reveal. After seat two look similar budget ahead.\nSuddenly everything responsibility station tell."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
