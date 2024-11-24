@@ -1,0 +1,25 @@
+{
+    "name": "Brian Hancock",
+    "age": 60,
+    "address": {
+        "street": "Cody Ports",
+        "city": "Hannahfort",
+        "state": "New Mexico",
+        "zip": "02318"
+    },
+    "contact": {
+        "phone": "(788)492-7857",
+        "servicePhone": "800121907"
+    },
+    "birthday": "1965-11-11",
+    "ip": "138.152.184.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother way pick three send write indicate should. Price threat forget care world someone fly majority.\nPut activity apply time food degree.\nMany development contain key discussion.",
+        "bio": "Nature list wrong young world doctor. Cultural term million if cut Mr.\nCareer strategy accept. Part human once wait because talk.\nWould score a computer every. Leg tend listen cut appear."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
