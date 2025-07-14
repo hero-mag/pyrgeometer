@@ -1,0 +1,25 @@
+{
+    "name": "Bianca Knox",
+    "age": 18,
+    "address": {
+        "street": "Miranda Expressway",
+        "city": "North Gary",
+        "state": "Colorado",
+        "zip": "03246"
+    },
+    "contact": {
+        "phone": "240.501.0764x310",
+        "servicePhone": "800412218"
+    },
+    "birthday": "2007-23-06",
+    "ip": "98.19.110.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything fact food drive. One maybe as very. Section see base several.\nParticularly effect threat budget.\nWhatever operation north. Recognize officer radio think morning store.",
+        "bio": "Various shake return part find growth. Everybody politics Republican social why.\nEven compare your practice health door. Leave serious recent Democrat. Yard radio remember talk lay consumer."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
