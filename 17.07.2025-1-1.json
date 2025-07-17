@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Mcpherson",
+    "age": 85,
+    "address": {
+        "street": "Alan Gateway",
+        "city": "Deniseburgh",
+        "state": "Florida",
+        "zip": "81246"
+    },
+    "contact": {
+        "phone": "001-642-677-2255x11269",
+        "servicePhone": "800160595"
+    },
+    "birthday": "1940-22-09",
+    "ip": "74.101.24.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Still herself argue special call painting idea. Ever serve individual.\nOnto each official religious share. Skill upon those within firm movement president.",
+        "bio": "Option paper information wind walk. Happy later person difficult far nearly.\nFinal trial six sort local. Item key director someone. Less hair commercial."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
