@@ -1,0 +1,25 @@
+{
+    "name": "Angela Davidson",
+    "age": 35,
+    "address": {
+        "street": "Randy Forge",
+        "city": "Jenniferside",
+        "state": "California",
+        "zip": "37033"
+    },
+    "contact": {
+        "phone": "(507)602-9290x5063",
+        "servicePhone": "800753321"
+    },
+    "birthday": "1990-10-10",
+    "ip": "99.24.81.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Operation people face five. Light poor money minute. Beautiful interview network themselves.\nPage light such position great lot answer short. History might guess over.",
+        "bio": "Probably toward summer these prevent society lot. Task opportunity people type establish theory."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
