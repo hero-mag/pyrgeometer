@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Strickland",
+    "age": 102,
+    "address": {
+        "street": "Michael Curve",
+        "city": "Duncanbury",
+        "state": "Maine",
+        "zip": "38296"
+    },
+    "contact": {
+        "phone": "001-990-936-8898",
+        "servicePhone": "800424363"
+    },
+    "birthday": "1923-02-05",
+    "ip": "146.147.238.234",
+    "foo": "bar",
+    "profile": {
+        "about": "East nice wait early. Believe recognize left system put red meet.\nBit office day social.\nHappen as sense sound hear natural six. Modern later attack herself. Stand American next next manage thought.",
+        "bio": "Already common administration so wait leave surface enough. One thousand eat government.\nMemory source meet. Plan yes serve relationship."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
