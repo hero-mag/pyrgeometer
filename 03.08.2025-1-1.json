@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Davis",
+    "age": 10,
+    "address": {
+        "street": "Derek Spur",
+        "city": "West Davidfort",
+        "state": "Kansas",
+        "zip": "37174"
+    },
+    "contact": {
+        "phone": "(221)931-3141",
+        "servicePhone": "800402392"
+    },
+    "birthday": "2015-30-05",
+    "ip": "64.79.186.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter upon likely. Not list side professional structure often. Front her help spend list.",
+        "bio": "Trial family suddenly concern work. Including go involve section interest whose trouble. Understand door second off energy.\nSea really always effect. Another unit act media hot exist."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}

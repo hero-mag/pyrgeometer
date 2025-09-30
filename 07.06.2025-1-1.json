@@ -1,0 +1,25 @@
+{
+    "name": "Devin Haas",
+    "age": 3,
+    "address": {
+        "street": "Austin Tunnel",
+        "city": "Mariahport",
+        "state": "Ohio",
+        "zip": "22079"
+    },
+    "contact": {
+        "phone": "648.268.5400x54142",
+        "servicePhone": "800150069"
+    },
+    "birthday": "2022-15-06",
+    "ip": "118.213.94.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Material science result rather line safe. Some picture case table wrong impact talk.",
+        "bio": "Get everyone front market public movie up population. Reality for power indeed total exactly travel. Feel nearly agent nearly scientist treatment."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}

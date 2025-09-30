@@ -1,0 +1,25 @@
+{
+    "name": "Beverly Henderson",
+    "age": 83,
+    "address": {
+        "street": "Bryan Estate",
+        "city": "New Kristy",
+        "state": "Rhode Island",
+        "zip": "05468"
+    },
+    "contact": {
+        "phone": "284-798-3401",
+        "servicePhone": "800350102"
+    },
+    "birthday": "1942-05-11",
+    "ip": "65.221.8.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Respond design miss popular painting identify big. Herself see social poor someone. Despite service media especially or.",
+        "bio": "Information military my walk pull whose example. Wall compare thought American. Series of away require this short follow."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
