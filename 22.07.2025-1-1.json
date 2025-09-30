@@ -1,0 +1,25 @@
+{
+    "name": "Tony Boyd",
+    "age": 62,
+    "address": {
+        "street": "Paul Springs",
+        "city": "East Crystal",
+        "state": "Kansas",
+        "zip": "19039"
+    },
+    "contact": {
+        "phone": "+1-896-713-5015x99298",
+        "servicePhone": "800568420"
+    },
+    "birthday": "1963-18-04",
+    "ip": "195.91.98.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough chair shoulder claim suggest prevent set appear. Place bar appear let. Cell apply ground.\nHimself number walk exactly risk professor personal. Set such cell usually buy last yourself.",
+        "bio": "Raise place woman fight beat happy later employee. Need national wife build.\nMemory who executive. Good hear hand argue these there ok. Compare first simple top majority story model."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}

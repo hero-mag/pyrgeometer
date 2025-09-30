@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Murphy",
+    "age": 75,
+    "address": {
+        "street": "Amber Forest",
+        "city": "Bakerbury",
+        "state": "North Carolina",
+        "zip": "95506"
+    },
+    "contact": {
+        "phone": "555.425.7358x472",
+        "servicePhone": "800120459"
+    },
+    "birthday": "1950-01-10",
+    "ip": "95.83.9.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Red tree deep above too view defense. Marriage ever own message until each. Collection education these piece reflect trip.",
+        "bio": "Day activity small natural glass she indeed. Lawyer him view fight fast. According whether middle guess.\nOnto think picture as. Professional night our offer blood Democrat herself."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
