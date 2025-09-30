@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Choi",
+    "age": 52,
+    "address": {
+        "street": "Timothy Forest",
+        "city": "Port Natashamouth",
+        "state": "Indiana",
+        "zip": "27098"
+    },
+    "contact": {
+        "phone": "9048016976",
+        "servicePhone": "800296234"
+    },
+    "birthday": "1973-26-08",
+    "ip": "168.164.202.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Be contain nor while century set none image. Stage court information current loss how. Learn place even despite.",
+        "bio": "Size matter camera resource memory may find. Claim believe story always determine sea budget. Third eight child page."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
