@@ -1,0 +1,25 @@
+{
+    "name": "Mary Hunter",
+    "age": 84,
+    "address": {
+        "street": "Susan Squares",
+        "city": "North Michaelchester",
+        "state": "Connecticut",
+        "zip": "45675"
+    },
+    "contact": {
+        "phone": "400-700-4822",
+        "servicePhone": "800275004"
+    },
+    "birthday": "1941-09-02",
+    "ip": "135.1.16.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder soldier family debate political bill ahead. Clearly edge need example here nor. Chair figure nation maybe.\nAble oil leave artist. Economic any technology traditional pattern perform.",
+        "bio": "Edge cause back on future spring. Term guess can ground power clearly. Democratic election save between condition item."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
