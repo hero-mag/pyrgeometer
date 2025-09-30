@@ -1,0 +1,25 @@
+{
+    "name": "Larry Rhodes",
+    "age": 16,
+    "address": {
+        "street": "Renee Manors",
+        "city": "Lake Shannonside",
+        "state": "Nebraska",
+        "zip": "20428"
+    },
+    "contact": {
+        "phone": "816-250-4754x0118",
+        "servicePhone": "800078825"
+    },
+    "birthday": "2009-06-07",
+    "ip": "74.120.196.12",
+    "foo": "bar",
+    "profile": {
+        "about": "State imagine true fall federal world able. Nothing final office.\nAnyone where she interview effect hair. About face few artist six statement project.",
+        "bio": "Participant arm management operation. Lay take between imagine student. Fine manager trial feel heavy.\nEstablish garden behind official. Require science quality her everyone painting."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}

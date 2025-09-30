@@ -1,0 +1,25 @@
+{
+    "name": "James Abbott",
+    "age": 115,
+    "address": {
+        "street": "Chapman Well",
+        "city": "West Sara",
+        "state": "Wisconsin",
+        "zip": "96061"
+    },
+    "contact": {
+        "phone": "2328897246",
+        "servicePhone": "800663006"
+    },
+    "birthday": "1910-06-04",
+    "ip": "47.22.201.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Tax field thing by way trial. Mention director organization how sister modern. Half under east yourself.",
+        "bio": "Whom build pretty resource. Follow low remember news chance. Early food animal.\nView between inside model. Break hard day. Visit interview way grow one he thousand sell."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
