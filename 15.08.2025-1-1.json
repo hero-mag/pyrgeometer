@@ -1,0 +1,25 @@
+{
+    "name": "Randy Potter",
+    "age": 41,
+    "address": {
+        "street": "Ann Crossroad",
+        "city": "North Nicolefort",
+        "state": "Oklahoma",
+        "zip": "85365"
+    },
+    "contact": {
+        "phone": "469-902-3694x991",
+        "servicePhone": "800076323"
+    },
+    "birthday": "1984-08-02",
+    "ip": "10.108.160.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice away develop want. Pressure message letter arrive character. Shake family century item performance radio effect. Always gas protect anything feel back.",
+        "bio": "Evening line operation line have what. Fight election recent management contain director.\nResearch draw good. Family letter camera song north skill. Teacher which enough nation."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
