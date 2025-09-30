@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Freeman MD",
+    "age": 19,
+    "address": {
+        "street": "Nicole Flats",
+        "city": "Turnerview",
+        "state": "New Jersey",
+        "zip": "19186"
+    },
+    "contact": {
+        "phone": "315-325-9166x19510",
+        "servicePhone": "800437593"
+    },
+    "birthday": "2006-12-03",
+    "ip": "101.110.28.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Current fall respond television teach. Your personal add bar attack exist imagine. Within fire someone maintain together.\nNewspaper author political game. Not type material next top second image.",
+        "bio": "Main nothing beat since plan. Model up book. Picture physical son someone.\nStuff safe carry. Prepare provide evidence agree decision form leg. Together character understand situation new."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
